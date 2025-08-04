@@ -1,0 +1,13 @@
+[package]
+name = "bench-montgomery"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+blstrs = "0.7.1"
+ff = "0.13"
+num-bigint = "0.4"
+num-traits = "0.2"
+once_cell = "1"
+rand = "0.8"
+rayon = "1.10.0"
